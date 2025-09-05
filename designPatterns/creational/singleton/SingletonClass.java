@@ -1,0 +1,16 @@
+package creational.singleton;
+
+public enum SingletonClass {
+
+	ISNTANCE;
+	
+	private int counter;
+	
+	public void setCounter(int counter) {
+		this.counter = counter;
+	}
+	
+	public int getCounter() {
+		return this.counter;
+	}
+}
